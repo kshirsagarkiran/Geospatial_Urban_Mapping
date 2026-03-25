@@ -1,0 +1,34 @@
+# --- Core Deep Learning ---
+torch>=2.2.0
+torchvision>=0.17.0
+pytorch-lightning>=2.2.0
+
+# --- Advanced Architectures ---
+segmentation-models-pytorch>=0.3.3
+
+# --- Geospatial & Earth Engine ---
+earthengine-api>=0.1.380
+geemap>=0.30.0
+rasterio>=1.3.0
+asf_search>=7.0.0
+geopy>=2.3.0
+
+# --- Data Processing & Math ---
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.2.0
+scikit-image>=0.21.0
+opencv-python>=4.8.0
+
+# --- Web App & Deployment (UPDATED) ---
+streamlit>=1.31.0
+Pillow>=10.2.0
+jupyter-server-proxy>=4.1.0
+
+# --- Visualization ---
+matplotlib>=3.8.0
+seaborn>=0.12.0
+
+# --- Utilities ---
+pyyaml>=6.0.1
+tqdm>=4.66.0

@@ -1,0 +1,32 @@
+# 🌍 GeoVision Urban Mapper - Git Ignore
+
+# 1. Heavy Data & Satellite Imagery
+data/
+*.tif
+*.tiff
+
+# 2. Saved Models & Visual Reports
+results/
+*.pth
+*.pt
+*.png
+*.jpg
+*.jpeg
+
+# 3. Large Binaries & Executables
+cloudflared-linux-amd64
+
+# 4. Python Cache & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# 5. Jupyter Notebooks (Hidden Checkpoints)
+.ipynb_checkpoints/
+
+# 6. OS Hidden Files
+.DS_Store
+Thumbs.db
